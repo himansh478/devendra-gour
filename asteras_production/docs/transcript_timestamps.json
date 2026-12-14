@@ -1,0 +1,22 @@
+{
+  "source": "asteras.MP3 (trimmed to speech)",
+  "duration_seconds": 33.2,
+  "language_detected": "UNKNOWN (transcription blocked - likely Hindi/Hinglish per project brief)",
+  "transcription_status": "PENDING - provide transcript to complete",
+  "segments": [
+    {"id": "S1",  "start": 0.00,  "end": 3.04,  "text": "[TRANSCRIPT NEEDED]"},
+    {"id": "S2",  "start": 3.41,  "end": 4.82,  "text": "[TRANSCRIPT NEEDED]"},
+    {"id": "S3",  "start": 5.03,  "end": 6.97,  "text": "[TRANSCRIPT NEEDED]"},
+    {"id": "S4",  "start": 7.11,  "end": 8.47,  "text": "[TRANSCRIPT NEEDED]"},
+    {"id": "S5",  "start": 8.67,  "end": 11.02, "text": "[TRANSCRIPT NEEDED]"},
+    {"id": "S6",  "start": 11.27, "end": 17.02, "text": "[TRANSCRIPT NEEDED - likely multiple sentences]"},
+    {"id": "S7",  "start": 17.15, "end": 23.87, "text": "[TRANSCRIPT NEEDED - likely multiple sentences]"},
+    {"id": "S8",  "start": 24.14, "end": 25.00, "text": "[TRANSCRIPT NEEDED]"},
+    {"id": "S9",  "start": 25.12, "end": 26.68, "text": "[TRANSCRIPT NEEDED]"},
+    {"id": "S10", "start": 26.88, "end": 27.95, "text": "[TRANSCRIPT NEEDED]"},
+    {"id": "S11", "start": 28.27, "end": 29.38, "text": "[TRANSCRIPT NEEDED]"},
+    {"id": "S12", "start": 29.52, "end": 30.67, "text": "[TRANSCRIPT NEEDED]"},
+    {"id": "S13", "start": 30.84, "end": 30.96, "text": "[TRANSCRIPT NEEDED - micro-beat]"},
+    {"id": "S14", "start": 31.29, "end": 32.89, "text": "[TRANSCRIPT NEEDED]"}
+  ]
+}

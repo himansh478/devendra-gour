@@ -1,0 +1,67 @@
+{
+  "title": "ASTERAS Draft (awaiting transcript mapping)",
+  "fps": 30,
+  "audio": "/home/user/devendra-gour/asteras_production/audio/asteras_trimmed.mp3",
+  "notes": "Draft plan timed to detected audio segments. Replace headlines/body/labels/images with transcript-accurate content once narration is mapped.",
+  "scenes": [
+    {
+      "id": "S1",
+      "type": "title",
+      "duration": 3.41,
+      "title": "ASTERAS",
+      "subtitle": "A cinematic explainer \u2014 built around your narration",
+      "label": "DRAFT VISUAL SYSTEM",
+      "notes": "Opening segment 0.00-3.05s (+pause to 3.41)"
+    },
+    {
+      "id": "S2",
+      "type": "statement",
+      "duration": 7.86,
+      "kicker": "The Core Idea",
+      "headline": "Every sentence deserves to be seen",
+      "body": "This draft is synced to your real audio timing. Once the transcript is mapped, each segment becomes a precise visual explanation.",
+      "notes": "Segment 3.41-11.03s (+pause to 11.27)"
+    },
+    {
+      "id": "S3",
+      "type": "explainer",
+      "duration": 12.8,
+      "kicker": "What the final build will include",
+      "headline": "Built for real understanding",
+      "body": "Your narration stays untouched. The visuals do the explaining.",
+      "steps": [
+        "Sentence-by-sentence visual mapping",
+        "Authentic photos, logos, and real assets",
+        "Code-driven animation for invisible concepts",
+        "Cinematic dark + yellow visual identity"
+      ],
+      "notes": "Long segment 11.27-23.87s (+pause to 24.07) - will be split into multiple scenes once transcribed"
+    },
+    {
+      "id": "S4",
+      "type": "statement",
+      "duration": 4.14,
+      "headline": "Real visuals. Real proof.",
+      "body": "Photos, logos, products, and code-driven animation \u2014 mapped to every line you speak.",
+      "notes": "Segment 24.07-27.95s (+pause to 28.21)",
+      "kicker": "Production standard"
+    },
+    {
+      "id": "S5",
+      "type": "statement",
+      "duration": 3.08,
+      "kicker": "Next step",
+      "headline": "Transcript \u2192 Visual map",
+      "body": "Share the narration text and I will rebuild this into the final sentence-accurate explainer.",
+      "notes": "Segment 28.21-30.98s (+pause to 31.29)"
+    },
+    {
+      "id": "S6",
+      "type": "outro",
+      "duration": 1.91,
+      "headline": "READY TO BUILD THE REAL STORY",
+      "body": "Audio synced. System ready. Content mapping next.",
+      "notes": "Segment 31.29-33.2s"
+    }
+  ]
+}
